@@ -1,0 +1,28 @@
+.stock-items {
+  margin-top: 24px;
+  padding: 16px;
+  border: 1px solid #d7d7d7;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.stock-items h2 {
+  margin-top: 0;
+}
+
+.stock-items table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.stock-items th,
+.stock-items td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+.stock-items .error {
+  color: #b00020;
+}

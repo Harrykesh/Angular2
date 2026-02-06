@@ -1,0 +1,10 @@
+IF OBJECT_ID('stock_items', 'U') IS NULL
+BEGIN
+  CREATE TABLE stock_items (
+  id BIGINT IDENTITY(1,1) PRIMARY KEY,
+  sku NVARCHAR(50) NOT NULL,
+  name NVARCHAR(200) NOT NULL,
+  quantity INT NOT NULL,
+  unit_price DECIMAL(10,2) NOT NULL
+  );
+END;
