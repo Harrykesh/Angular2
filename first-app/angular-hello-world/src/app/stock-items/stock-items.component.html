@@ -1,0 +1,27 @@
+<section class="stock-items">
+  <h2>Stock Items</h2>
+
+  <p *ngIf="loading">Loading stock items...</p>
+  <p class="error" *ngIf="!loading && errorMessage">{{ errorMessage }}</p>
+
+  <table *ngIf="!loading && items.length">
+    <thead>
+      <tr>
+        <th>SKU</th>
+        <th>Name</th>
+        <th>Quantity</th>
+        <th>Unit Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of items">
+        <td>{{ item.sku }}</td>
+        <td>{{ item.name }}</td>
+        <td>{{ item.quantity }}</td>
+        <td>{{ item.unitPrice | currency:'USD':true }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p *ngIf="!loading && !items.length">No stock items found.</p>
+</section>
